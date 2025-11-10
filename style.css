@@ -460,7 +460,7 @@ margin-left: 2rem;
     .main {
         width: 80%;
         height: auto;
-        background-color: purple;
+        /* background-color: purple; */
 
         /* font-size: 18px; */
     }
